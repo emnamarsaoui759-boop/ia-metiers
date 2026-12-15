@@ -16,7 +16,7 @@ a { color: #e75480; }
 ::selection { background-color: #ff9db8; color: #2d2d3a; }
 ::-moz-selection { background-color: #ff9db8; color: #2d2d3a; }
 
-/* ===== Header : photo derrière le titre (Flexbox) ===== */
+/* ===== Header : fond rose uni (Flexbox) ===== */
 header {
   display: flex;
   flex-direction: column;
@@ -24,12 +24,9 @@ header {
   text-align: center;
   color: white;
   padding: 16px 30px 10px;
-  background: #e75480 url("img/disparition.jpeg") center center no-repeat;
-  background-size: cover;
+  background-color: #e75480;
   animation: descente 1s ease-out;
 }
-body.transformation header { background-image: url("img/transformation.jpeg"); }
-body.emergence header { background-image: url("img/emergence.jpeg"); }
 
 /* Logo : barre en haut du header (Flexbox), sans cadre */
 .logo {

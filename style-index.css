@@ -13,7 +13,7 @@ h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; }
 
 a { color: #e75480; }
 
-/* ===== Header : photo derrière le titre (Flexbox) ===== */
+/* ===== Header : fond rose uni (Flexbox) ===== */
 header {
   display: flex;
   flex-direction: column;
@@ -21,8 +21,7 @@ header {
   text-align: center;
   color: white;
   padding: 16px 30px 0;
-  background: #e75480 url("img/banniere.jpeg") center center no-repeat;
-  background-size: cover;
+  background-color: #e75480;
   animation: apparition 1s ease-out;
 }
 
