@@ -13,6 +13,10 @@ h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; }
 
 a { color: #e75480; }
 
+/* Couleur du texte sélectionné (rose, comme les pages de catégories) */
+::selection { background-color: #ff9db8; color: #2d2d3a; }
+::-moz-selection { background-color: #ff9db8; color: #2d2d3a; }
+
 /* ===== Header : fond rose uni (Flexbox) ===== */
 header {
   display: flex;
